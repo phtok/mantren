@@ -2216,15 +2216,31 @@
         "quelle": "GA 270i, Tafel zur Siebenten Stunde (11.4.1924)"
       },
       "varianten": {
-        "prosa": "In der Sechsten Wiederholungsstunde (GA 270c, 17.9.1924) wird dieses Mantram wortgleich wiederholt und um die Deutung der Steigerungen (webest/lebest/strebest, Weisheit/Schein/Tugend) erweitert.",
+        "prosa": "Die App-Fassung der zweiten Strophe folgt der Sechsten Wiederholungsstunde (GA 270c, 17.9.1924), nicht der Siebten Stunde. In der Siebten Stunde (11.4.1924) lautet die Zeile ‹Des Denkens keimerweckend Weltenleben›. Am 17.9.1924 begründet Rudolf Steiner die Doppelform selbst: Das Fühlen bleibe Fühlen, strahle aber ‹auf der einen Seite nach dem Denken, auf der anderen Seite nach dem Wollen; es ist beides zugleich›. Darum sei hier eine Zeile zu denken, ‹wo wir ineinanderweben dasjenige, was es ausstrahlt nach oben und nach unten. Diese Zeile muss so lauten: Und Fühlen wird dir des Denkens Wollens, Wollens Denkens, keimerweckend Weltenleben.› An die Tafel schreibt er sie zweifach untereinander (‹Des Denkens keimerweckend Weltenleben. / Des Wollens keimerweckend Weltenleben.›) und verlangt, beides gleichzeitig zu denken, ‹dass es ineinander in eins verfließt, weil es so vor der Welt dasteht›. Bindestriche und Schrägstrich der App-Zeile (‹Des Denkens-Wollens / Wollens-Denkens›) sind Setzung des Mantrenbüchleins Basel 2024; die Nachschrift hat ‹Des Denkens Wollens, Wollens Denkens›. Die übrigen Zeilen sind wortgleich, bis auf ‹Schein› (17.9.) statt ‹Scheine› (11.4.).",
         "fassungen": [
           {
-            "fassung": "GA 270c, Sechste Wiederholungsstunde (17.9.1924) – Wiederholung",
-            "text": "Des Kopfes Geist, du kannst ihn wollen … Des Herzens Seele, du kannst sie fühlen … Der Glieder Kraft, du kannst sie denken …",
-            "quelle": "GA 270c, S. 130–133",
-            "abweichung": "Wortgleich; die Steigerungen webest/lebest/strebest und Weisheit/Schein/Tugend werden ausdrücklich genannt.",
+            "fassung": "GA 270a, Siebte Stunde (11.4.1924)",
+            "text": "Des Herzens Seele, / Du kannst sie fühlen; / Und Fühlen wird dir / Des Denkens keimerweckend Weltenleben; / Du lebest in dem Scheine.",
+            "quelle": "GA 270a, S. 182",
+            "abweichung": "Einfache Form: nur ‹Des Denkens›.",
+            "vortrag": "stunde-7",
+            "anker": "m-umkehr"
+          },
+          {
+            "fassung": "GA 270c, Sechste Wiederholungsstunde (17.9.1924) – gesprochen",
+            "text": "Des Herzens Seele, / Du kannst sie fühlen; / Und Fühlen wird dir / Des Denkens Wollens, Wollens Denkens / keimerweckend Weltenleben; / Du lebest in dem Schein.",
+            "quelle": "GA 270c, S. 129–133; Wortlaut geprüft am deutschen Text des Rudolf Steiner Archive (rsarchive.org, Vortrag vom 17.9.1924), 6.12.2026",
+            "abweichung": "Doppelform, von Rudolf Steiner begründet (‹Diese Zeile muss so lauten›); nach der Schlusslesung der Zusatz ‹— Des Denkwollens —›. Die Steigerungen webest/lebest/strebest und Weisheit/Schein/Tugend werden ausdrücklich genannt.",
             "vortrag": "wh-6",
             "anker": "m-umkehr"
+          },
+          {
+            "fassung": "GA 270c, Sechste Wiederholungsstunde (17.9.1924) – Tafelanschrift laut Nachschrift",
+            "text": "Des Herzens Seele, / Du kannst sie fühlen; / Und Fühlen wird dir / Des Denkens keimerweckend Weltenleben. / Des Wollens keimerweckend Weltenleben. / Du lebest in dem Schein.",
+            "quelle": "Wie oben. Die Tafel selbst (GA 270, 5. Auflage 2022, Tafelanhang S. 853) ist noch nicht eingesehen und liegt nicht im Bestand der App.",
+            "abweichung": "Zwei Zeilen untereinander statt der verwobenen Doppelzeile; ‹Herzens› und ‹fühlen› unterstrichen.",
+            "vortrag": "wh-6",
+            "anker": "mahnung-hinfuehrung"
           }
         ]
       }
