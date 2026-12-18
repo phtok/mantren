@@ -1489,6 +1489,9 @@ mark {
 
 /* ─────────────── Kommentar-Klappe ─────────────── */
 
+/* Menü ‹Ohne Hinweise›: Zustand steht vor dem ersten Paint fest. */
+html[data-hinweise="aus"] .klappe { display: none; }
+
 .klappe {
   max-width: 36rem;
   margin: 5rem 0 0;

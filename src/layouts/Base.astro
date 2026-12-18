@@ -92,6 +92,11 @@ const offlineUrls = buildOfflineUrls(base);
           }
         } catch (e) {}
         try {
+          if (localStorage.getItem('mantren:hinweise') === 'aus') {
+            document.documentElement.setAttribute('data-hinweise', 'aus');
+          }
+        } catch (e) {}
+        try {
           if (localStorage.getItem('edition') === 'plex') {
             document.documentElement.setAttribute('data-edition', 'plex');
           }
@@ -151,6 +156,16 @@ const offlineUrls = buildOfflineUrls(base);
             >
               <span class="topbar-menu-icon" aria-hidden="true">⇔</span>
               <span class="topbar-menu-label" data-lang-label>Französisch</span>
+            </button>
+            <button
+              class="topbar-menu-item"
+              id="hinweise-toggle"
+              type="button"
+              role="menuitemcheckbox"
+              aria-checked="true"
+            >
+              <span class="topbar-menu-icon" aria-hidden="true">✎</span>
+              <span class="topbar-menu-label" data-hinweise-label>Ohne Hinweise</span>
             </button>
             <a class="topbar-menu-item" href={`${base}offline/`} role="menuitem">
               <span class="topbar-menu-icon" aria-hidden="true">◌</span>
@@ -231,6 +246,27 @@ const offlineUrls = buildOfflineUrls(base);
             else { html.setAttribute('data-edition', 'plex'); }
             try { localStorage.setItem('edition', isPlex ? 'default' : 'plex'); } catch (e) {}
             refreshEditionLabel();
+          });
+        }
+
+        // Hinweise-Umschalter: blendet die Kommentar-Klappen (‹Hinweis zu …›)
+        // auf allen Seiten aus, über html[data-hinweise="aus"].
+        var hinweiseBtn = document.getElementById('hinweise-toggle');
+        var hinweiseLabel = hinweiseBtn && hinweiseBtn.querySelector('[data-hinweise-label]');
+        function refreshHinweiseLabel() {
+          if (!hinweiseBtn) return;
+          var aus = html.getAttribute('data-hinweise') === 'aus';
+          hinweiseBtn.setAttribute('aria-checked', aus ? 'false' : 'true');
+          if (hinweiseLabel) hinweiseLabel.textContent = aus ? 'Mit Hinweisen' : 'Ohne Hinweise';
+        }
+        if (hinweiseBtn) {
+          refreshHinweiseLabel();
+          hinweiseBtn.addEventListener('click', function () {
+            var aus = html.getAttribute('data-hinweise') === 'aus';
+            if (aus) { html.removeAttribute('data-hinweise'); }
+            else { html.setAttribute('data-hinweise', 'aus'); }
+            try { localStorage.setItem('mantren:hinweise', aus ? 'an' : 'aus'); } catch (e) {}
+            refreshHinweiseLabel();
           });
         }
 
